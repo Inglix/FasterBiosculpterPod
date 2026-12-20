@@ -1,40 +1,41 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
-	<Inglix.Installed_Version>Version Installée</Inglix.Installed_Version>
-	<Inglix.Faster_Biosculpter_Pod>Biosculpteur Rapide</Inglix.Faster_Biosculpter_Pod>
+	<Inglix.Installed_Version>Version installée</Inglix.Installed_Version>
+	<Inglix.Faster_Biosculpter_Pod>Faster Biosculpter Pod</Inglix.Faster_Biosculpter_Pod>
 	
-	<Inglix.Medic_Cycle>Cycle médical</Inglix.Medic_Cycle>
+	<Inglix.Medic_Cycle>Cycle de soin</Inglix.Medic_Cycle>
 	<Inglix.Bioregeneration_Cycle>Cycle de biorégénération</Inglix.Bioregeneration_Cycle>
-	<Inglix.Age_Reversal_Cycle>Cycle d'inversion de l'âge</Inglix.Age_Reversal_Cycle>
+	<Inglix.Age_Reversal_Cycle>Cycle de rajeunissement</Inglix.Age_Reversal_Cycle>
 	<Inglix.Pleasure_Cycle>Cycle de plaisir</Inglix.Pleasure_Cycle>
 	<Inglix.Miscellaneous_Options>Options diverses</Inglix.Miscellaneous_Options>
-	<Inglix.Biotuning_Duration>Durée de la synchronisation biologique</Inglix.Biotuning_Duration>
-	<Inglix.Biotuned_Speed>Facteur de vitesse de cycle synchronisé</Inglix.Biotuned_Speed>
-	<Inglix.Power_Consumption>Consommation d'énergie active</Inglix.Power_Consumption>
-	<Inglix.Standby_Consumption>Consommation d'énergie en veille</Inglix.Standby_Consumption>
+	<Inglix.Biotuning_Duration>Durée du bioajustement</Inglix.Biotuning_Duration>
+	<Inglix.Biotuned_Speed>Facteur de vitesse du bioajustement</Inglix.Biotuned_Speed>
+	<Inglix.Power_Consumption>Consommation d'énergie en marche</Inglix.Power_Consumption>
+	<Inglix.Standby_Consumption>Consommation électrique en veille</Inglix.Standby_Consumption>
 	<Inglix.Building_Cost>Coût de construction</Inglix.Building_Cost>
-	<Inglix.Research_Cost>Coût de la recherche</Inglix.Research_Cost>
+	<Inglix.Research_Cost>Coût de recherche</Inglix.Research_Cost>
 	
-	<Inglix.Biosculpting_Research>Recherche en biosculptage</Inglix.Biosculpting_Research>
-	<Inglix.Bioregeneration_Research>Recherche en biorégénération</Inglix.Bioregeneration_Research>
-	<Inglix.Require_HiTechBench>Nécessite un poste hi-tech de recherche</Inglix.Require_HiTechBench>
-	<Inglix.Require_MultiAnalyzer>Nécessite un multi-analyseur</Inglix.Require_MultiAnalyzer>
+	<Inglix.Biosculpting_Research>Recherche du biosculptage</Inglix.Biosculpting_Research>
+	<Inglix.Bioregeneration_Research>Recherche de la biorégénération</Inglix.Bioregeneration_Research>
+	<Inglix.Require_HiTechBench>Exige un poste hi-tech de recherche</Inglix.Require_HiTechBench>
+	<Inglix.Require_MultiAnalyzer>Exige un multi-analyseur</Inglix.Require_MultiAnalyzer>
 	
 	<Inglix.Cycle_Duration>Durée du cycle</Inglix.Cycle_Duration>
-	<Inglix.Nutrition_Required>Nutrition requise</Inglix.Nutrition_Required>
-	<Inglix.MedicineUltratech_Required>Médicament de Glitterworld requis</Inglix.MedicineUltratech_Required>
-	<Inglix.Age_Reversed>Âge inversé</Inglix.Age_Reversed>
-	<Inglix.Mood_Duration>Durée de l'humeur</Inglix.Mood_Duration>
-	<Inglix.Mood_Effect>Effet d'humeur</Inglix.Mood_Effect>
+	<Inglix.Nutrition_Required>Nutrition nécessaire</Inglix.Nutrition_Required>
+	<Inglix.MedicineUltratech_Required>Médicaments avancés nécessaires</Inglix.MedicineUltratech_Required>
+	<Inglix.Age_Reversed>Années de rajeunissement</Inglix.Age_Reversed>
+	<Inglix.Mood_Duration>Durée de l'effet sur l'humeur</Inglix.Mood_Duration>
+	<Inglix.Mood_Effect>Effet sur l'humeur</Inglix.Mood_Effect>
 	
-	<Inglix.Use_Quadrums>Utiliser les saisons dans les durées</Inglix.Use_Quadrums>
-	<Inglix.Use_Hours>Utiliser les heures dans les durées</Inglix.Use_Hours>
+	<Inglix.Use_Quadrums>Durées en saisons</Inglix.Use_Quadrums>
+	<Inglix.Use_Hours>Durées en heures</Inglix.Use_Hours>
 	
-	<Inglix.Apply_Custom_Values>Appliquer des valeurs personnalisées</Inglix.Apply_Custom_Values>
+	<Inglix.Apply_Custom_Values>Appliquer les valeurs personnalisées</Inglix.Apply_Custom_Values>
 	<Inglix.Apply_Recommended_Values>Appliquer les valeurs recommandées</Inglix.Apply_Recommended_Values>
-	<Inglix.Apply_Vanilla_Values>Appliquer les valeurs standard</Inglix.Apply_Vanilla_Values>
+	<Inglix.Apply_Vanilla_Values>Appliquer les valeurs du jeu de base</Inglix.Apply_Vanilla_Values>
 	
-	<Inglix.Biosculpter_Description>Une capsule immersive équipée d'un injecteur de fluide biosculptant et d'un système de contrôle attaché. Il peut effectuer une variété d'altérations biologiques, y compris rajeunir et donner du plaisir. Chaque capsule est adaptée à son utilisateur et ne peut être utilisée par personne d'autre. Le biotuning se réinitialise après {0} jours. Les croyants transhumanistes croient que les capsules de biosculptage sont d'une importance cruciale dans leur quête pour transcender les limitations physiques humaines normales.</Inglix.Biosculpter_Description>
-	<Inglix.Biosculpter_Description_No_Biotuning>Une capsule immersive équipée d'un injecteur de fluide biosculptant et d'un système de contrôle attaché. Il peut effectuer une variété d'altérations biologiques, y compris rajeunir et donner du plaisir. Les croyants transhumanistes croient que les capsules de biosculptage sont d'une importance cruciale dans leur quête pour transcender les limitations physiques humaines normales.</Inglix.Biosculpter_Description_No_Biotuning>
+	<Inglix.Biosculpter_Description>Une capsule immersive équipée d'un injecteur de fluide de biosculptage et d'un système de commande. Elle peut effectuer différentes altérations biologiques, dont le rajeunissement et le plaisir. Chaque capsule se bioajuste à son utilisateur et ne peut servir à personne d'autre. Le bioajustement se réinitialise après {0} jours. Les adeptes du transhumanisme jugent les capsules de biosculptage essentielles dans leur quête pour dépasser les limites physiques humaines.</Inglix.Biosculpter_Description>
+	<Inglix.Biosculpter_Description_No_Biotuning>Une capsule immersive équipée d'un injecteur de fluide de biosculptage et d'un système de commande. Elle peut effectuer différentes altérations biologiques, dont le rajeunissement et le plaisir. Les adeptes du transhumanisme jugent les capsules de biosculptage essentielles dans leur quête pour dépasser les limites physiques humaines.</Inglix.Biosculpter_Description_No_Biotuning>
 	
+	<BiosculpterAutoAgeReversalDescription>Satisfait automatiquement le désir de {PAWN_labelShort} d'effectuer un traitement de rajeunissement dans cette capsule, conformément à ses croyances. {NEXTTREATMENT}</BiosculpterAutoAgeReversalDescription>
 </LanguageData>
